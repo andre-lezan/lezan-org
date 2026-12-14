@@ -127,3 +127,12 @@
     box.addEventListener('dragstart', function (e) { e.preventDefault(); });
   });
 })();
+
+/* Photo deterrent: all images */
+(function () {
+  function protect(img) { img.draggable = false; img.setAttribute('draggable', 'false'); }
+  document.querySelectorAll('img').forEach(protect);
+  new MutationObserver(function (ms) { ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1) { if (n.tagName === 'IMG') protect(n); n.querySelectorAll && n.querySelectorAll('img').forEach(protect); } }); }); }).observe(document.documentElement, { childList: true, subtree: true });
+  document.addEventListener('contextmenu', function (e) { if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
+  document.addEventListener('dragstart', function (e) { if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
+})();
