@@ -1,0 +1,4 @@
+Contact: mailto:contact@lezan.org
+Expires: 2027-12-31T23:59:59Z
+Preferred-Languages: en, pt, es
+Canonical: https://lezan.org/.well-known/security.txt
