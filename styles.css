@@ -468,3 +468,21 @@ canvas.ai-flow { width: 100%; aspect-ratio: 16 / 10; display: block; }
 
 /* Photo deterrent: all images */
 img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+/* Photo deterrent, strongest: images are never the pointer/drag target,
+   and a transparent overlay sits over the portrait photos so click-hold-drag
+   hits the overlay, not the image. */
+img, picture img, a img {
+  pointer-events: none !important;
+  -webkit-user-drag: none !important;
+  user-select: none !important; -webkit-user-select: none !important;
+  -webkit-touch-callout: none !important;
+}
+.hero-portrait, .proof-photo { position: relative; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.hero-portrait::before, .proof-photo::before {
+  content: ""; position: absolute; inset: 0; z-index: 3;
+  background: transparent; pointer-events: auto;
+  user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.hero-portrait::before { border-radius: 24px; }
+.proof-photo::before { border-radius: 18px; }

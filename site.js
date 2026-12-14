@@ -136,3 +136,22 @@
   document.addEventListener('contextmenu', function (e) { if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
   document.addEventListener('dragstart', function (e) { if (e.target && e.target.tagName === 'IMG') e.preventDefault(); });
 })();
+
+/* Photo deterrent, strongest: capture-phase block on drag/context/select/mousedown
+   for any image or portrait container, so click-hold-drag cannot start. */
+(function () {
+  function protect(img) {
+    img.draggable = false;
+    img.setAttribute('draggable', 'false');
+    img.ondragstart = function () { return false; };
+  }
+  document.querySelectorAll('img').forEach(protect);
+  function isProtected(t) {
+    return !!(t && t.closest && t.closest('img, picture, .hero-portrait, .proof-photo'));
+  }
+  ['dragstart', 'contextmenu', 'selectstart', 'mousedown'].forEach(function (type) {
+    document.addEventListener(type, function (e) {
+      if (isProtected(e.target)) e.preventDefault();
+    }, true);
+  });
+})();
