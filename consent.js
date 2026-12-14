@@ -68,13 +68,14 @@
     bar.id = "consent-bar";
     bar.setAttribute("role", "dialog");
     bar.setAttribute("aria-label", L.settings);
-    bar.style.cssText = "position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;" +
-      "max-width:42rem;margin:0 auto;background:#0a2140;color:#eef4f9;" +
-      "border:1px solid rgba(141,196,235,.35);border-radius:14px;" +
-      "padding:1rem 1.25rem;font-family:inherit;font-size:.95rem;line-height:1.5;" +
-      "box-shadow:0 12px 40px rgba(0,0,0,.45)";
+    bar.style.cssText = "position:fixed;left:1rem;bottom:1rem;z-index:60;" +
+      "width:min(300px,calc(100vw - 2rem));box-sizing:border-box;" +
+      "background:#0a2140;color:#eef4f9;" +
+      "border:1px solid rgba(141,196,235,.35);border-radius:12px;" +
+      "padding:.8rem .9rem;font-family:inherit;font-size:13.5px;line-height:1.45;" +
+      "box-shadow:0 8px 28px rgba(0,0,0,.4)";
     var p = document.createElement("p");
-    p.style.cssText = "margin:0 0 .85rem";
+    p.style.cssText = "margin:0 0 .65rem";
     p.textContent = L.text + " ";
     var a = document.createElement("a");
     a.href = L.href;
@@ -83,14 +84,16 @@
     p.appendChild(a);
     bar.appendChild(p);
     var row = document.createElement("div");
-    row.style.cssText = "display:flex;gap:.75rem;flex-wrap:wrap";
+    row.style.cssText = "display:flex;gap:.5rem";
     [["granted", L.accept], ["denied", L.reject]].forEach(function (pair) {
       var b = document.createElement("button");
       b.type = "button";
       b.textContent = pair[1];
-      b.style.cssText = "flex:1 1 8rem;padding:.65rem 1rem;border-radius:999px;" +
-        "border:1px solid #5cc0f0;background:transparent;color:#eef4f9;" +
-        "font:inherit;font-weight:600;cursor:pointer";
+      b.style.cssText = "flex:1;padding:.45rem .75rem;border-radius:8px;" +
+        "border:1px solid #5cc0f0;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;" +
+        (pair[0] === "granted"
+          ? "background:#5cc0f0;color:#061628"
+          : "background:transparent;color:#eef4f9");
       b.addEventListener("click", function () { decide(pair[0]); });
       row.appendChild(b);
     });
