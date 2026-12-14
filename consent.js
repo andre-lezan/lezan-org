@@ -7,24 +7,24 @@
   var lang = (document.documentElement.lang || "en").slice(0, 2);
   var T = {
     en: {
-      text: "I use Google Analytics to see how many people visit and which pages they read. It only sets cookies if you accept.",
+      text: "I use Google Analytics to understand visits. Cookies only if you accept.",
       accept: "Accept", reject: "Reject", settings: "Cookie settings",
       privacy: "Privacy policy", href: "/privacy"
     },
     es: {
-      text: "Uso Google Analytics para ver cuántas personas visitan el sitio y qué páginas leen. Solo instala cookies si aceptas.",
+      text: "Uso Google Analytics para entender las visitas. Cookies solo si aceptas.",
       accept: "Aceptar", reject: "Rechazar", settings: "Configuración de cookies",
       privacy: "Política de privacidad", href: "/es/privacy"
     },
     pt: {
-      text: "Uso o Google Analytics para ver quantas pessoas visitam o site e quais páginas leem. Ele só usa cookies se você aceitar.",
+      text: "Uso o Google Analytics para entender as visitas. Cookies só se você aceitar.",
       accept: "Aceitar", reject: "Recusar", settings: "Configurações de cookies",
       privacy: "Política de privacidade", href: "/pt/privacy"
     }
   }[lang] || null;
   if (!T) { lang = "en"; }
   var L = T || {
-    text: "I use Google Analytics to see how many people visit and which pages they read. It only sets cookies if you accept.",
+    text: "I use Google Analytics to understand visits. Cookies only if you accept.",
     accept: "Accept", reject: "Reject", settings: "Cookie settings",
     privacy: "Privacy policy", href: "/privacy"
   };
