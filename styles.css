@@ -457,3 +457,11 @@ canvas.ai-flow { width: 100%; aspect-ratio: 16 / 10; display: block; }
 .proof-name { font-weight: 700; margin-bottom: .35rem; }
 .proof .muted { margin: 0; }
 @media (max-width: 35rem) { .proof { align-items: flex-start; } .proof-photo { width: 5rem; height: 5rem; } }
+
+/* Portrait photo deterrent: no select, drag, long-press callout or direct pointer target */
+.hero-portrait, .proof-photo { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.hero-portrait img, .proof-photo img {
+  user-select: none; -webkit-user-select: none;
+  -webkit-user-drag: none; -webkit-touch-callout: none;
+  pointer-events: none;
+}

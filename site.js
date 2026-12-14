@@ -118,4 +118,12 @@
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true });
     parallax();
   }
+
+  // Portrait photo deterrent: block right-click / long-press menu and dragging on the photo only
+  document.querySelectorAll('.hero-portrait, .proof-photo').forEach(function (box) {
+    var img = box.querySelector('img');
+    if (img) img.setAttribute('draggable', 'false');
+    box.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+    box.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  });
 })();
