@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Lezan blog</title>
+<link>https://lezan.org/es/blog</link>
+<description>Textos ocasionales sobre modelos de negocio fintech, operaciones y automatización, por André Lezan Fernandes.</description>
+<language>es</language>
+<atom:link href="https://lezan.org/feed-es.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Cómo saber si el modelo de negocio de una fintech tiene sentido</title>
+<link>https://lezan.org/es/blog/como-saber-si-el-modelo-de-negocio-de-una-fintech-tiene-sentido</link>
+<guid isPermaLink="true">https://lezan.org/es/blog/como-saber-si-el-modelo-de-negocio-de-una-fintech-tiene-sentido</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0200</pubDate>
+<description>Quién paga, dónde está el dinero, si la licencia coincide con la promesa y si la economía unitaria resiste el contacto con la realidad. Una forma clara de desarmar el modelo de negocio de una fintech antes de firmar.</description>
+<enclosure url="https://lezan.org/images/blog-fintech-bridge-og.svg" type="image/svg+xml" length="90296"/>
+</item>
+</channel>
+</rss>
