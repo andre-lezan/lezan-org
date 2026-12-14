@@ -583,3 +583,14 @@ img, picture img, a img {
 .auto-advice-cols { display:grid; gap:1rem clamp(2rem,5vw,4rem); align-items:start; }
 @media (min-width:52rem){ .auto-advice-cols{grid-template-columns:1fr 1fr;} }
 .auto-advice-cols p { max-width:none; margin:0; }
+
+/* Blog: plain article text, checklist, disclaimer */
+.article .meta { margin-bottom: 1rem; }
+.article-body ol { padding-left: 1.4rem; max-width: var(--measure); margin: 0 0 1.25em; }
+.article-body ol li { margin-bottom: .55rem; line-height: 1.6; }
+.article-body ol li::marker { color: var(--current); font-weight: 600; }
+.article-body p { line-height: 1.75; }
+.article-rule { border: 0; border-top: 1px solid var(--line); margin: 2.75rem 0 1.5rem; max-width: var(--measure); }
+.article-disclaimer { color: var(--mist); font-size: .9375rem; line-height: 1.65; }
+.article-cta { margin-top: 2.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.blog-list { margin-top: 0; }
