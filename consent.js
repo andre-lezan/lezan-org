@@ -7,26 +7,26 @@
   var lang = (document.documentElement.lang || "en").slice(0, 2);
   var T = {
     en: {
-      text: "We use cookies.",
+      text: "This site uses cookies.",
       accept: "Accept", reject: "Reject", settings: "Cookie settings",
-      privacy: "Privacy policy", href: "/privacy"
+      privacy: "Learn more", href: "/privacy"
     },
     es: {
-      text: "Usamos cookies.",
+      text: "Este sitio usa cookies.",
       accept: "Aceptar", reject: "Rechazar", settings: "Configuración de cookies",
-      privacy: "Política de privacidad", href: "/es/privacy"
+      privacy: "Más información", href: "/es/privacy"
     },
     pt: {
-      text: "Usamos cookies.",
+      text: "Este site usa cookies.",
       accept: "Aceitar", reject: "Recusar", settings: "Configurações de cookies",
-      privacy: "Política de privacidade", href: "/pt/privacy"
+      privacy: "Saiba mais", href: "/pt/privacy"
     }
   }[lang] || null;
   if (!T) { lang = "en"; }
   var L = T || {
-    text: "We use cookies.",
+    text: "This site uses cookies.",
     accept: "Accept", reject: "Reject", settings: "Cookie settings",
-    privacy: "Privacy policy", href: "/privacy"
+    privacy: "Learn more", href: "/privacy"
   };
 
   window.dataLayer = window.dataLayer || [];
