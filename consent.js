@@ -7,24 +7,24 @@
   var lang = (document.documentElement.lang || "en").slice(0, 2);
   var T = {
     en: {
-      text: "I use Google Analytics to understand visits. Cookies only if you accept.",
+      text: "Analytics cookies, only if you accept.",
       accept: "Accept", reject: "Reject", settings: "Cookie settings",
       privacy: "Privacy policy", href: "/privacy"
     },
     es: {
-      text: "Uso Google Analytics para entender las visitas. Cookies solo si aceptas.",
+      text: "Cookies de analítica, solo si aceptas.",
       accept: "Aceptar", reject: "Rechazar", settings: "Configuración de cookies",
       privacy: "Política de privacidad", href: "/es/privacy"
     },
     pt: {
-      text: "Uso o Google Analytics para entender as visitas. Cookies só se você aceitar.",
+      text: "Cookies de análise, só se você aceitar.",
       accept: "Aceitar", reject: "Recusar", settings: "Configurações de cookies",
       privacy: "Política de privacidade", href: "/pt/privacy"
     }
   }[lang] || null;
   if (!T) { lang = "en"; }
   var L = T || {
-    text: "I use Google Analytics to understand visits. Cookies only if you accept.",
+    text: "Analytics cookies, only if you accept.",
     accept: "Accept", reject: "Reject", settings: "Cookie settings",
     privacy: "Privacy policy", href: "/privacy"
   };
