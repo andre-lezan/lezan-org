@@ -487,3 +487,26 @@ img, picture img, a img {
 }
 .hero-portrait::before { border-radius: 24px; }
 .proof-photo::before { border-radius: 18px; }
+
+/* Homepage additions 2026-12-14: availability, proof, work cards, FAQ, contact meta */
+.avail-badge { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid rgba(92,192,240,.55); color: var(--current); border-radius: 999px; padding: .4rem .95rem; font-size: .9375rem; font-weight: 600; margin: 0 0 1.5rem; max-width: none; }
+.avail-dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--current); box-shadow: 0 0 0 4px rgba(92,192,240,.18); flex: none; }
+.proof-band { padding: 0 0 clamp(2rem, 5vw, 3.5rem); }
+.proof-strip { list-style: none; margin: 0; padding: 1.5rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.25rem 2rem; }
+@media (min-width: 52rem) { .proof-strip { grid-template-columns: repeat(5, minmax(0,1fr)); } }
+.proof-strip li { display: grid; gap: .2rem; align-content: start; }
+.proof-strip b { font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 700; letter-spacing: -.03em; line-height: 1; color: var(--current); }
+.proof-strip span { color: var(--mist); font-size: .9375rem; line-height: 1.35; }
+.work-cards { display: grid; gap: 1.5rem; grid-template-columns: minmax(0,1fr); margin-top: 2.75rem; }
+@media (min-width: 52rem) { .work-cards { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+.work-card { display: grid; gap: .75rem; align-content: start; background: linear-gradient(160deg, rgba(16,48,90,.85), rgba(10,33,64,.6)); border: 1px solid var(--line); border-radius: 18px; padding: clamp(1.5rem, 3vw, 2rem); color: var(--foam); transition: transform .4s var(--ease), border-color .4s, box-shadow .4s; }
+.work-card:hover { transform: translateY(-4px); border-color: rgba(92,192,240,.5); box-shadow: 0 24px 50px -24px rgba(0,0,0,.6); }
+.work-card strong { font-size: clamp(1.25rem, 1.8vw, 1.5rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.25; }
+.work-card span { color: var(--mist); line-height: 1.55; }
+.faq { margin-top: 2.5rem; max-width: 44rem; }
+.faq details { border-top: 1px solid var(--line); padding: 1.1rem 0; }
+.faq details:last-child { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 1.125rem; color: var(--foam); }
+.faq summary::marker { color: var(--current); }
+.faq p { margin: .75rem 0 0; color: var(--mist); }
+.contact-meta { margin-top: 1.75rem; font-size: .9375rem; position: relative; }
