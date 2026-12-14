@@ -577,11 +577,9 @@ img, picture img, a img {
  .auto-flow ol::after{display:none}
 }
 
-/* Independent advice: two-column, no empty right half */
+/* Independent advice: heading on top, paragraphs side by side, no card */
 .automation-page .auto-advice { padding-top:clamp(3rem,6vw,4.5rem); }
-.auto-advice-grid { display:grid; gap:clamp(1.5rem,4vw,3.5rem); align-items:start; }
-@media (min-width:52rem){ .auto-advice-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);} }
-.auto-advice-head h2 { margin:0; max-width:12ch; }
-.auto-advice-card { border:1px solid var(--line); border-top:2px solid var(--current); border-radius:18px; padding:clamp(1.5rem,3vw,2.25rem); background:linear-gradient(160deg,rgba(16,48,90,.82),rgba(10,33,64,.55)); }
-.auto-advice-card p { max-width:none; }
-.auto-advice-card p:last-child { margin-bottom:0; }
+.auto-advice h2 { margin:0 0 clamp(1.25rem,3vw,2rem); max-width:none; }
+.auto-advice-cols { display:grid; gap:1rem clamp(2rem,5vw,4rem); align-items:start; }
+@media (min-width:52rem){ .auto-advice-cols{grid-template-columns:1fr 1fr;} }
+.auto-advice-cols p { max-width:none; margin:0; }
