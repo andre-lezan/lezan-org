@@ -114,6 +114,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 @media (min-width: 56rem) { .hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); } }
 .hero h1 { max-width: none; font-size: clamp(2.1rem, 4.8vw, 4.6rem); line-height: 1.08; }
 .hero .lead { margin-top: 1.75rem; }
+.hero-open { margin-top: 1.25rem; max-width: 34rem; line-height: 1.6; color: var(--foam); }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: center; margin-top: 2.25rem; }
 .hero-portrait { position: relative; max-width: 24rem; justify-self: end; width: calc(100% - 14px); margin: 0 14px 14px 0; }
 .hero-portrait img { position: relative; z-index: 1; display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%;
@@ -298,7 +299,7 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: var(--c
   .js .hero h1 .line > span { display: block; transform: translateY(105%); animation: rise 1s var(--ease) forwards; }
   .js .hero h1 .line:nth-child(2) > span { animation-delay: .12s; }
   .js .hero h1 .line:nth-child(3) > span { animation-delay: .24s; }
-  .js .hero .lead, .js .hero-cta { opacity: 0; animation: fade-up .9s var(--ease) .5s forwards; }
+  .js .hero .lead, .js .hero-open, .js .hero-cta { opacity: 0; animation: fade-up .9s var(--ease) .5s forwards; }
   .js .hero-cta { animation-delay: .65s; }
   .js .hero-portrait img { opacity: 0; animation: portrait-in 1.4s var(--ease) .3s forwards; }
 
